@@ -1,0 +1,108 @@
+SITE AMBRA - MODE D'EMPLOI
+=================================
+
+CONTENU DU DOSSIER
+------------------
+index.html     le site entier (textes, design, bougies, panier)
+img/           les photos des bougies
+LISEZ-MOI.txt  ce mode d'emploi
+
+GARDE TOUJOURS CE DOSSIER ENTIER. Fais une copie de sauvegarde
+(clé USB, Google Drive) avant chaque grosse modification.
+
+
+1. VOIR LE SITE SUR TON ORDINATEUR
+----------------------------------
+Double-clique sur index.html : il s'ouvre dans ton navigateur.
+Après chaque modification : enregistre le fichier (Ctrl+S),
+puis actualise la page du navigateur (F5).
+
+
+2. OUVRIR LE FICHIER POUR LE MODIFIER
+-------------------------------------
+Clic droit sur index.html > Ouvrir avec > Visual Studio Code
+(ou Bloc-notes). Ne l'ouvre jamais avec Word.
+Pour trouver une phrase : Ctrl+F.
+
+
+3. CHANGER UN TEXTE
+-------------------
+Cherche la phrase avec Ctrl+F et réécris-la.
+Exemples : "Livraison offerte dès 80 DT" (annonce en haut),
+"Notre histoire", les questions de la FAQ, "E-mail : à ajouter".
+Ne touche pas aux signes < > autour des textes.
+
+
+4. CHANGER UN PRIX, UN NOM, UN PARFUM
+-------------------------------------
+Cherche "MODE D'EMPLOI : TES BOUGIES" (vers la fin du fichier).
+Chaque ligne = une bougie, par exemple :
+
+ {id:"jasmin",n:"Jasmin",t:"En verre",...,p:38,...},
+
+  n:"Jasmin"   -> le nom
+  p:38         -> le prix en DT
+  notes:"..."  -> le parfum
+Tout est expliqué juste au-dessus de la liste dans le fichier.
+
+
+5. AJOUTER UNE BOUGIE AVEC SA PHOTO
+-----------------------------------
+a) Mets la photo dans le dossier img, avec un nom simple
+   sans espace ni accent : par exemple  img/caramel.jpg
+   (JPG, PNG ou WEBP. Photo carrée de préférence, moins de 300 Ko.)
+b) Dans la liste des bougies, copie une ligne entière et colle-la dessous.
+c) Change :  id:"caramel"  (unique !)  n:"Caramel"  p:40
+             img:"img/caramel.jpg"
+   et enlève  ,ill:1  si c'est TA photo.
+d) Garde la virgule à la fin de la ligne.
+
+
+6. SUPPRIMER UNE BOUGIE
+-----------------------
+Efface sa ligne entière dans la liste.
+Attention : les bougies "jasmin", "fleur", "ambre", "rose", "vanille",
+"oud", "musc", "bulle-r", "sphere" et "trio" servent aussi aux dessins
+de l'accueil et des univers. Si tu en supprimes une, garde sa ligne
+mais change le nom / prix, ou demande de l'aide pour adapter les dessins.
+
+
+7. WHATSAPP ET LIVRAISON
+------------------------
+Cherche "MODE D'EMPLOI : RÉGLAGES".
+  WA="21621423361"   -> ton numéro (216 + 8 chiffres)
+  FREE=80            -> livraison offerte à partir de ce montant
+  SHIP=7             -> prix de la livraison
+Si tu changes de numéro, remplace aussi 21621423361 partout
+(Ctrl+H dans VS Code = rechercher et remplacer).
+
+
+8. SI LE SITE NE S'AFFICHE PLUS BIEN
+------------------------------------
+Presque toujours : une virgule ou un guillemet " oublié dans la liste
+des bougies. Annule avec Ctrl+Z jusqu'à ce que ça remarche,
+ou reprends ta copie de sauvegarde.
+
+
+9. METTRE LE SITE EN LIGNE GRATUITEMENT
+---------------------------------------
+a) Va sur  https://app.netlify.com/drop  (crée un compte gratuit).
+b) Glisse le dossier bougies-site entier sur la page.
+c) Tu obtiens une adresse web à partager (Instagram, WhatsApp...).
+Pour mettre à jour : modifie le dossier, puis glisse-le de nouveau
+sur ton site dans Netlify (onglet "Deploys").
+Plus tard, tu peux acheter un nom de domaine (ex. ambra.tn)
+et le relier au site dans Netlify.
+
+
+RAPPEL IMPORTANT
+----------------
+Les photos marquées "Photo d'illustration" ne sont pas tes bougies.
+Remplace-les par tes propres photos avant de vendre, et enlève ,ill:1.
+
+
+LOGO
+-----
+Dans le dossier img : logo.svg (noir), logo-blanc.svg (blanc, pour fond foncé),
+monogramme.svg (le petit dessin seul). Les images PNG du logo pour Instagram /
+Facebook sont dans le dossier logo-ambra (à côté du dossier du site).
