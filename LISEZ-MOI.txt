@@ -106,3 +106,16 @@ LOGO
 Dans le dossier img : logo.svg (noir), logo-blanc.svg (blanc, pour fond foncé),
 monogramme.svg (le petit dessin seul). Les images PNG du logo pour Instagram /
 Facebook sont dans le dossier logo-ambra (à côté du dossier du site).
+
+SITE EN LIGNE (GITHUB PAGES)
+----------------------------
+Adresse du site : https://rym-zoghlami.github.io/ambra/
+Code du site    : https://github.com/rym-zoghlami/ambra
+
+Pour mettre à jour le site, sans Claude :
+1. Modifie index.html (ou ajoute des photos dans img) dans ce dossier.
+2. Va sur https://github.com/rym-zoghlami/ambra et connecte-toi.
+3. Clique sur "Add file" puis "Upload files".
+4. Fais glisser le fichier modifié (index.html, ou le dossier img pour les photos).
+5. En bas, clique sur "Commit changes".
+6. Attends 1 à 2 minutes : le site en ligne est à jour.
