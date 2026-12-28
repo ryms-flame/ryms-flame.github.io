@@ -28,7 +28,7 @@ Pour trouver une phrase : Ctrl+F.
 3. CHANGER UN TEXTE
 -------------------
 Cherche la phrase avec Ctrl+F et réécris-la.
-Exemples : "Livraison offerte dès 80 DT" (annonce en haut),
+Exemples : "Livraison offerte dès 100 DT" (annonce en haut),
 "Notre histoire", les questions de la FAQ, "E-mail : à ajouter".
 Ne touche pas aux signes < > autour des textes.
 
@@ -71,7 +71,7 @@ mais change le nom / prix, ou demande de l'aide pour adapter les dessins.
 ------------------------
 Cherche "MODE D'EMPLOI : RÉGLAGES".
   WA="21621423361"   -> ton numéro (216 + 8 chiffres)
-  FREE=80            -> livraison offerte à partir de ce montant
+  FREE=100           -> livraison offerte à partir de ce montant
   SHIP=7             -> prix de la livraison
 Si tu changes de numéro, remplace aussi 21621423361 partout
 (Ctrl+H dans VS Code = rechercher et remplacer).
