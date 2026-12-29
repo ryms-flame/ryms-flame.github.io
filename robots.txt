@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rym-zoghlami.github.io/rymsflame/sitemap.xml
+Sitemap: https://ryms-flame.github.io/sitemap.xml

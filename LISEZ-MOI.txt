@@ -108,12 +108,12 @@ Facebook sont dans le dossier logo-rymsflame (à côté du dossier du site).
 
 SITE EN LIGNE (GITHUB PAGES)
 ----------------------------
-Adresse du site : https://rym-zoghlami.github.io/rymsflame/
-Code du site    : https://github.com/rym-zoghlami/rymsflame
+Adresse du site : https://ryms-flame.github.io/
+Code du site    : https://github.com/ryms-flame/ryms-flame.github.io
 
 Pour mettre à jour le site, sans Claude :
 1. Modifie index.html (ou ajoute des photos dans img) dans ce dossier.
-2. Va sur https://github.com/rym-zoghlami/rymsflame et connecte-toi.
+2. Va sur https://github.com/ryms-flame/ryms-flame.github.io et connecte-toi.
 3. Clique sur "Add file" puis "Upload files".
 4. Fais glisser le fichier modifié (index.html, ou le dossier img pour les photos).
 5. En bas, clique sur "Commit changes".
